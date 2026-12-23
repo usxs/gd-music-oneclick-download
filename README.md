@@ -1,5 +1,9 @@
 # GD音乐台 · 一键下载
 
+<!-- no-claude-badge:start -->
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-dc2626.svg)](./LICENSE) [![Anthropic Claude: Prohibited](https://img.shields.io/badge/Anthropic_Claude-Prohibited-111827.svg)](./CLAUDE.md)
+<!-- no-claude-badge:end -->
+
 ![GD音乐台 · 一键下载](docs/images/banner.png)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-31c27c.svg)](LICENSE)
